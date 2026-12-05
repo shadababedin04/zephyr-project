@@ -1,16 +1,22 @@
-# editors
-.vscode
-*.swp
-*~
+# Zephyr build output
+build/
+cmake-build-*/
 
-# python
-.venv
-
-# build
-/build*
-/twister-out*
-
+# Python
+.venv/
 __pycache__/
+*.pyc
 
-# docs
-/doc/_build*
+# Generated firmware
+*.elf
+*.hex
+*.bin
+*.map
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
